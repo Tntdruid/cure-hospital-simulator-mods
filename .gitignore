@@ -1,0 +1,16 @@
+# personal saves (contain account data)
+backup/
+*.sav
+
+# CureDev working files
+CureDev/run.lua
+CureDev/run.tmp
+CureDev/out.txt
+
+# release packages
+dist/
+
+# system files
+Thumbs.db
+desktop.ini
+.DS_Store
